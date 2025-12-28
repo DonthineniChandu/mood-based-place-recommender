@@ -1,6 +1,5 @@
-/target
-/.idea
-/.vscode
+/target/
+**/target/
+*.jar
+*.class
 *.log
-*.iml
-.DS_Store
